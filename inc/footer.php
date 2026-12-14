@@ -1,6 +1,6 @@
   <footer>
     <p>Portfolio d’Evan Boisseau · Brive, France</p>
-    <p>Mis à jour le : <strong>14/12/2026 à 16:31</strong></p>
+    <p>Mis à jour le : <strong>14/12/2026 à 16:33</strong></p>
     <ul>
         <a href="https://www.linkedin.com/in/evan-boisseau-a34aa92a6/"
            target="_blank"
