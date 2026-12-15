@@ -2,4 +2,7 @@
 
 Accéssible sur : https://mon-scolaire.fr/portfolio/
 
-Ajouter pdf "production réalisé Tech-Soultion SLAM/SISR"
+## Mes contacts :
+
+*   Linkedin : https://www.linkedin.com/in/evan-boisseau-a34aa92a6/
+*   Mail : evan.boisseau@mon-scolaire.fr
